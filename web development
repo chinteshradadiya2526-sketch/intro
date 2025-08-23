@@ -1,0 +1,8 @@
+Web Development Overview
+Web development is the process of creating websites and web applications that are accessed via the internet or an intranet. It involves a combination of programming, design, and problem-solving to build interactive and functional digital experiences.
+Key Aspects of Web Development:
+ Frontend Development: Focuses on the user interface and experience. Technologies include HTML, CSS, and JavaScript. Frameworks like React, Angular, and Vue.js make development faster and more dynamic.
+ Backend Development: Handles server-side logic, databases, and APIs. Popular languages are Python, Java, PHP, Node.js, and Ruby. Frameworks such as Django, Express, and Spring Boot are commonly used.
+ Full Stack Development: Involves both frontend and backend skills, allowing developers to build complete solutions from server to browser.
+ Responsive Design: Ensures websites work well on all devices, using techniques like flexible layouts and media queries.
+Web Hosting & Deployment: After development, websites are hosted on servers and made accessible online.
